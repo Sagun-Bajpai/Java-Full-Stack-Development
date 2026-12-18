@@ -1,0 +1,21 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Compiled Java files
+out/
+*.class
+target/
+
+# System files
+desktop.ini
+
+# Java crash logs
+hs_err_pid*.log
+
+# Environment files
+.env
+application-local.properties
