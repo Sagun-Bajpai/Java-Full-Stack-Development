@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"Java_Doc_AdvancedJava2","c":"Java_Doc","l":"add(int, int)","u":"add(int,int)"},{"p":"Java_Doc_AdvancedJava2","c":"Java_Doc","l":"Java_Doc()","u":"%3Cinit%3E()"},{"p":"Java_Doc_AdvancedJava2","c":"Java_Doc","l":"main(String[])","u":"main(java.lang.String[])"}];updateSearchResults();

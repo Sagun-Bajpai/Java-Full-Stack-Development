@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"Collection_FrameWork_Java","l":"Calculatar"}];updateSearchResults();

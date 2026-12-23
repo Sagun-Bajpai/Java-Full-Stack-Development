@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"Java_Doc_AdvancedJava2"}];updateSearchResults();

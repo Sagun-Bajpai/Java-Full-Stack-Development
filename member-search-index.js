@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"Collection_FrameWork_Java","c":"Calculatar","l":"Calculatar()","u":"%3Cinit%3E()"},{"p":"Collection_FrameWork_Java","c":"Calculatar","l":"main(String[])","u":"main(java.lang.String[])"}];updateSearchResults();
